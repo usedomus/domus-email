@@ -4,7 +4,7 @@ compatibility_date = "2026-09-25"
 compatibility_flags = ["nodejs_compat"]
 
 # Só recebe email — não serve nenhum asset/front (isso é o Worker principal
-# do Domus, `wrangler.jsonc` na raiz do repo, deploy separado).
+# do Domus, no repositório usedomus/domus, deploy separado).
 #
 # Infra de email (dashboard Cloudflare, não é código):
 # Compute > Email Service > Email Routing > Routing Rules > Catch-all rule
