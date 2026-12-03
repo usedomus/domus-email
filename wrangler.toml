@@ -8,7 +8,7 @@ compatibility_flags = ["nodejs_compat"]
 #
 # Infra de email (dashboard Cloudflare, não é código):
 # Compute > Email Service > Email Routing > Routing Rules > Catch-all rule
-# > Active > Send to a Worker > domus-streaming-email, na zone fwahl.me.
+# > Active > Send to a Worker > domus-streaming-email, na zone usedomus.app.
 # Convive com qualquer regra específica já existente no domínio (regra
 # específica sempre vence sobre o catch-all).
 #
